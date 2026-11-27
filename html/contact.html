@@ -8,7 +8,7 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="../css/style.css?v=5" rel="stylesheet">
+    <link href="../css/style.css?v=45" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 </head>
 
@@ -31,7 +31,30 @@
                 <a href="contact.html" class="active">Contact</a>
                 <a href="summer_camp.html">Summer Camp</a>
             </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="ministry.html">Ministry</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="summer_camp.html">Summer Camp</a>
+
+            <div class="mobile-menu-social">
+                <a href="https://www.youtube.com/@crfsweb8775" class="social-btn youtube" target="_blank" aria-label="YouTube">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/happycrfs/?igsh=cTJuMXF1b21uMXVv#" class="social-btn instagram" target="_blank" aria-label="Instagram">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                </a>
+            </div>
+        </div>
     </header>
 
     <section class="contact-page">
@@ -49,7 +72,6 @@
                 <div class="contact-info">
                     <div class="info-card">
                         <div class="info-item">
-                            <span class="info-icon">💬</span>
                             <div>
                                 <h4>CRFS Inquiries</h4>
                                 <p>Cecilia Yeung, Samuel Siu</p>
@@ -59,7 +81,6 @@
 
                     <div class="info-card">
                         <div class="info-item">
-                            <span class="info-icon">📞</span>
                             <div>
                                 <h4>Phone Number</h4>
                                 <p>(604) 339-5901</p>
@@ -69,7 +90,6 @@
 
                     <div class="info-card">
                         <div class="info-item">
-                            <span class="info-icon">📧</span>
                             <div>
                                 <h4>Business Email</h4>
                                 <p>crfs.richmond@gmail.com</p>
@@ -79,7 +99,6 @@
 
                     <div class="info-card">
                         <div class="info-item">
-                            <span class="info-icon">⛪</span>
                             <div>
                                 <h4>Church Address</h4>
                                 <p>Trinity Lutheran Church. 7100 Granville Ave Richmond,BC. V6Y1N8</p>
@@ -89,7 +108,6 @@
 
                     <div class="info-card">
                         <div class="info-item">
-                            <span class="info-icon">📬</span>
                             <div>
                                 <h4>Mailing Address</h4>
                                 <p>6993 Heather St. Vancouver, BC. V6P 3P5</p>
@@ -137,51 +155,49 @@
                 
                 <div class="donation-methods">
                     <div class="donation-method">
-                        <div class="donation-icon">💵</div>
                         <h4>Cash</h4>
-                        <p>In-person cash donations accepted at our location</p>
-                        <button class="donate-btn" onclick="showCashPopup()">Learn More</button>
+                        <p>We accept in-person donations at our location.</p>
+                        <div class="donation-address highlight">
+                            <strong>Trinity Lutheran Church<br>7100 Granville Ave Richmond, BC. V6Y1N8</strong>
+                        </div>
                     </div>
                     
                     <div class="donation-method">
-                        <div class="donation-icon">📝</div>
                         <h4>Cheque</h4>
-                        <p>Make cheques payable to Christian Respite Family Service</p>
-                        <button class="donate-btn" onclick="showChequePopup()">Get Address</button>
+                        <div class="cheque-columns">
+                            <div class="cheque-column">
+                                <p>Kindly make payable to:</p>
+                                <div class="donation-address highlight">
+                                    <strong>Christian Respite Family Service</strong>
+                                </div>
+                            </div>
+                            <div class="cheque-column">
+                                <p>If mailing, send to:</p>
+                                <div class="donation-address highlight">
+                                    <strong>#4-9800 Odlin Rd.<br>Richmond, BC V6X 0C2</strong>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                     
                     <div class="donation-method">
-                        <div class="donation-icon">💳</div>
                         <h4>E-Transfer</h4>
-                        <p>Send e-transfers to our organization</p>
-                        <button class="donate-btn" onclick="showEmailPopup()">Get Email</button>
+                        <p>Kindly send your e-transfer to:</p>
+                        <div class="donation-address highlight">
+                            <strong>ritamlchow@gmail.com</strong>
+                        </div>
                     </div>
                     
                     <div class="donation-method">
-                        <div class="donation-icon">🔗</div>
                         <h4>Zeffy</h4>
                         <p>Online donations through Zeffy</p>
-                        <a href="https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-3667" target="_blank" class="donate-btn">Donate with Zeffy</a>
+                        <a href="https://www.zeffy.com/en-CA/donation-form/donate-to-change-lives-3667" target="_blank" class="donate-btn zeffy-btn">Donate with Zeffy</a>
                     </div>
                 </div>
 
-                <!-- Thank You Message -->
-                <div class="donation-thankyou">
-                    <p>Thank you for your generosity! Every donation helps us continue serving children and families in need.</p>
-                </div>
             </div>
         </div>
     </section>
-
-    <!-- Popup Modal -->
-    <div class="popup-overlay" id="donationPopup">
-        <div class="popup-content">
-            <button class="popup-close" onclick="closePopup()">&times;</button>
-            <div class="popup-body" id="popupBody">
-                <!-- Content loaded here -->
-            </div>
-        </div>
-    </div>
 
     <!-- Footer -->
     <footer class="footer">
@@ -190,13 +206,12 @@
                 <h3>Christian Respite Family Service</h3>
                 
                 <div class="contact-section">
-                    <span class="contact-label">Contact Us</span>
                     <div class="btn-group">
                         <a href="https://www.youtube.com/@crfsweb8775" class="social-btn youtube" target="_blank">
-                            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-label="YouTube"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube
+                            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-label="YouTube"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                         </a>
                         <a href="https://www.instagram.com/happycrfs/?igsh=cTJuMXF1b21uMXVv#" class="social-btn instagram" target="_blank">
-                            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-label="Instagram"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg> Instagram
+                            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-label="Instagram"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
                         </a>
                     </div>
                 </div>
@@ -235,71 +250,30 @@
             alert('Thank you for reaching out! Your email draft has been opened. Please send it to complete your message.');
         });
 
-        // Popup Functions
-        function showPopup(content) {
-            document.getElementById('popupBody').innerHTML = content;
-            document.getElementById('donationPopup').classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closePopup() {
-            document.getElementById('donationPopup').classList.remove('active');
-            document.body.style.overflow = 'auto';
-        }
-
-        // Close popup when clicking outside
-        document.getElementById('donationPopup').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closePopup();
-            }
-        });
-
-        // Cash Popup
-        function showCashPopup() {
-            showPopup(`
-                <div class="popup-icon">💵</div>
-                <h3>Cash Donations</h3>
-                <p>We accept in-person cash donations at our location.</p>
-                <div class="popup-address">
-                    <strong>📍 Our Location</strong>
-                    <p>Trinity Lutheran Church<br>7100 Granville Ave<br>Richmond, BC V6Y1N8</p>
-                </div>
-                <button class="popup-btn" onclick="closePopup()">Got It</button>
-            `);
-        }
-
-        // Cheque Popup
-        function showChequePopup() {
-            showPopup(`
-                <div class="popup-icon">📝</div>
-                <h3>Cheque Donations</h3>
-                <p>Please make cheques payable to:</p>
-                <div class="popup-address highlight">
-                    <strong>Christian Respite Family Service</strong>
-                </div>
-                <p><strong>Mail to:</strong></p>
-                <div class="popup-address">
-                    <p>#4-9800 Odlin Rd.<br>Richmond, BC V6X 0C2</p>
-                </div>
-                <button class="popup-btn" onclick="closePopup()">Got It</button>
-            `);
-        }
-
-        // Email Popup
-        function showEmailPopup() {
-            showPopup(`
-                <div class="popup-icon">📧</div>
-                <h3>E-Transfer Donations</h3>
-                <p>Send your e-transfer to:</p>
-                <div class="popup-address highlight">
-                    <strong>crfs.richmond@gmail.com</strong>
-                </div>
-                <button class="popup-btn" onclick="closePopup()">Got It</button>
-            `);
-        }
     </script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        var hamburger = document.getElementById('hamburger');
+        var mobileMenu = document.getElementById('mobileMenu');
+        if (hamburger && mobileMenu) {
+            hamburger.addEventListener('click', function () {
+                var open = mobileMenu.classList.toggle('open');
+                hamburger.classList.toggle('open', open);
+                hamburger.setAttribute('aria-expanded', open);
+                document.body.classList.toggle('menu-open', open);
+            });
+            mobileMenu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.remove('open');
+                    hamburger.classList.remove('open');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                    document.body.classList.remove('menu-open');
+                });
+            });
+        }
+    </script>
 
 </body>
 </html>
