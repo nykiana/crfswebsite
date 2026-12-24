@@ -7,11 +7,11 @@
     <title>Summer Camp - Christian Respite Family Service</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../css/style.css?v=51" rel="stylesheet">
+    <link href="../css/style.css?v=125" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 </head>
 
-<body>
+<body class="camp-page gallery-chevrons">
 
     <!-- Row 1 Header -->
     <header>
@@ -37,6 +37,7 @@
                 </div>
                 <a href="summer_camp.html" class="active">Summer Camp</a>
                 <a href="contact.html">Contact</a>
+                <a href="contact.html#donate" class="nav-donate">Donate</a>
             </div>
             <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
                 <span></span>
@@ -68,6 +69,7 @@
                     <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
                 </a>
             </div>
+            <a href="contact.html#donate" class="nav-donate">Donate</a>
         </div>
     </header>
 
@@ -86,12 +88,31 @@
                     <img src="../images/camp2.jpg" alt="Summer Camp Activities">
                 </div>
                 <div class="split-content">
-                    <ul>
-                        <li>Runs between mid-July until the end of August</li>
-                        <li>Camp activities are suitable for children ages K-12.</li>
-                        <li>Activities: Computer tech classes, outdoor field games, survival skills, nature park tour, ice skating, badminton, and Olympic Oval rock climbing.</li>
-                        <li>Online registration begins in June, promotional flyers will be available with more details.</li>
-                    </ul>
+                    <h2 class="camp-facts-title">About the Camp</h2>
+                    <dl class="camp-facts">
+                        <div>
+                            <dt>When</dt>
+                            <dd>Mid-July to the end of August</dd>
+                        </div>
+                        <div>
+                            <dt>Ages</dt>
+                            <dd>K-12</dd>
+                        </div>
+                    </dl>
+                    <div><h3 class="camp-facts-label">Activities</h3>
+                    <ul class="home-pills camp-activities">
+                            <li>Computer tech classes</li>
+                            <li>Outdoor field games</li>
+                            <li>Survival skills</li>
+                            <li>Nature park tour</li>
+                            <li>Ice skating</li>
+                            <li>Badminton</li>
+                            <li>Olympic Oval rock climbing</li>
+                    </ul></div>
+                    <div class="camp-register">
+                        <h3 class="camp-facts-label">Registration</h3>
+                        <p>Online registration begins in June, promotional flyers will be available with more details.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -101,48 +122,66 @@
     <section class="gallery-panel">
         <div class="container">
             <div class="gallery-layout">
-                <div class="gallery-tabs">
-                    <button class="gallery-tab active" data-year="2025">2025</button>
-                    <button class="gallery-tab" data-year="2026">2026</button>
-                    <button class="gallery-tab" data-year="2027">2027</button>
+                <div class="gallery-tabs" role="tablist" aria-label="Summer camp year">
+                    <button type="button" class="gallery-tab" role="tab" id="tab-2027" aria-controls="gallery-2027" aria-selected="false" tabindex="-1" data-year="2027">
+                        <strong>2027</strong>
+                        <span>Coming soon</span>
+                    </button>
+                    <button type="button" class="gallery-tab active" role="tab" id="tab-2026" aria-controls="gallery-2026" aria-selected="true" tabindex="0" data-year="2026">
+                        <strong>2026</strong>
+                        <span>Virtual to Reality</span>
+                    </button>
+                    <button type="button" class="gallery-tab" role="tab" id="tab-2025" aria-controls="gallery-2025" aria-selected="false" tabindex="-1" data-year="2025">
+                        <strong>2025</strong>
+                        <span>Photo gallery</span>
+                    </button>
                 </div>
 
                 <div class="gallery-stage">
                     <div class="gallery-viewport">
-                        <div class="gallery-pane active" id="gallery-2025">
-                        <p class="gallery-media-label">Media:</p>
+                        <div class="gallery-pane" id="gallery-2025" role="tabpanel" aria-labelledby="tab-2025">
+                        <div class="camp-year camp-year-single">
+                            <div class="camp-year-text">
+                                <span class="home-eyebrow">Summer Camp</span>
+                                <h2>2025</h2>
+                            </div>
+                        </div>
+                        <div class="gallery-media-head">
+                            <h3>Photos &amp; videos</h3>
+                            <span class="gallery-page-info" aria-live="polite"></span>
+                        </div>
                         <div class="gallery-grid-wrap">
                         <button class="gallery-nav-btn prev" aria-label="Previous">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
                         </button>
                         <div class="gallery-grid">
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.06_e69e04d6.jpg" data-caption="July 20, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.06_e69e04d6.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-20 at 18.43.06_e69e04d6.jpg" data-caption="July 20, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-20 at 18.43.06_e69e04d6.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.03_ec0bcf57.jpg" data-caption="July 20, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.03_ec0bcf57.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-20 at 18.43.03_ec0bcf57.jpg" data-caption="July 20, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-20 at 18.43.03_ec0bcf57.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.03_1d4fc690.jpg" data-caption="July 20, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.03_1d4fc690.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-20 at 18.43.03_1d4fc690.jpg" data-caption="July 20, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-20 at 18.43.03_1d4fc690.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.03_1b9435db.jpg" data-caption="July 20, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.03_1b9435db.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-20 at 18.43.03_1b9435db.jpg" data-caption="July 20, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-20 at 18.43.03_1b9435db.jpg" alt="Summer Camp 2025">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2025/WhatsApp Video 2025-07-20 at 18.43.02_e1175181.mp4" data-caption="July 20, 2025">
                         <video preload="metadata" muted src="../images/summer-camp-2025/WhatsApp Video 2025-07-20 at 18.43.02_e1175181.mp4"></video>
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.42.59_7ef2a005.jpg" data-caption="July 20, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.42.59_7ef2a005.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-20 at 18.42.59_7ef2a005.jpg" data-caption="July 20, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-20 at 18.42.59_7ef2a005.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.42.58_799593c0.jpg" data-caption="July 20, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.42.58_799593c0.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-20 at 18.42.58_799593c0.jpg" data-caption="July 20, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-20 at 18.42.58_799593c0.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.42.56_6e27ac8d.jpg" data-caption="July 20, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.42.56_6e27ac8d.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-20 at 18.42.56_6e27ac8d.jpg" data-caption="July 20, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-20 at 18.42.56_6e27ac8d.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 17.27.00_92c5883f.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 17.27.00_92c5883f.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 17.27.00_92c5883f.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 17.27.00_92c5883f.jpg" alt="Summer Camp 2025">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2025/WhatsApp Video 2025-07-17 at 16.54.35_84bc1509.mp4" data-caption="July 17, 2025">
                         <video preload="metadata" muted src="../images/summer-camp-2025/WhatsApp Video 2025-07-17 at 16.54.35_84bc1509.mp4"></video>
@@ -152,60 +191,60 @@
                         <video preload="metadata" muted src="../images/summer-camp-2025/WhatsApp Video 2025-07-17 at 16.54.21_b811386c.mp4"></video>
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 16.54.15_8789215f.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 16.54.15_8789215f.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 16.54.15_8789215f.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 16.54.15_8789215f.jpg" alt="Summer Camp 2025">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2025/WhatsApp Video 2025-07-17 at 16.54.07_c56f66ba.mp4" data-caption="July 17, 2025">
-                        <video preload="metadata" muted src="../images/summer-camp-2025/WhatsApp Video 2025-07-17 at 16.54.07_c56f66ba.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/poster/WhatsApp Video 2025-07-17 at 16.54.07_c56f66ba.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2025/WhatsApp Video 2025-07-17 at 16.41.13_2810b17b.mp4" data-caption="July 17, 2025">
-                        <video preload="metadata" muted src="../images/summer-camp-2025/WhatsApp Video 2025-07-17 at 16.41.13_2810b17b.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/poster/WhatsApp Video 2025-07-17 at 16.41.13_2810b17b.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 16.40.20_6720cd68.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 16.40.20_6720cd68.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 16.40.20_6720cd68.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 16.40.20_6720cd68.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 16.40.20_30c67ad8.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 16.40.20_30c67ad8.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 16.40.20_30c67ad8.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 16.40.20_30c67ad8.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 14.02.08_fdcd5c0c.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 14.02.08_fdcd5c0c.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 14.02.08_fdcd5c0c.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 14.02.08_fdcd5c0c.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 11.39.48_9521a6a5.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 11.39.48_9521a6a5.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 11.39.48_9521a6a5.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 11.39.48_9521a6a5.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 11.39.48_1e323dc6.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 11.39.48_1e323dc6.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 11.39.48_1e323dc6.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 11.39.48_1e323dc6.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 11.39.47_6a95fd07.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 11.39.47_6a95fd07.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 11.39.47_6a95fd07.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 11.39.47_6a95fd07.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 10.30.15_3d1b6bd8.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 10.30.15_3d1b6bd8.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 10.30.15_3d1b6bd8.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 10.30.15_3d1b6bd8.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 10.30.14_db98d250.jpg" data-caption="July 17, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-17 at 10.30.14_db98d250.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-17 at 10.30.14_db98d250.jpg" data-caption="July 17, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-17 at 10.30.14_db98d250.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-12 at 18.54.45_1ce87379.jpg" data-caption="July 12, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-12 at 18.54.45_1ce87379.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-12 at 18.54.45_1ce87379.jpg" data-caption="July 12, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-12 at 18.54.45_1ce87379.jpg" alt="Summer Camp 2025">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2025/WhatsApp Video 2025-07-09 at 17.39.29_f802a775.mp4" data-caption="July 9, 2025">
-                        <video preload="metadata" muted src="../images/summer-camp-2025/WhatsApp Video 2025-07-09 at 17.39.29_f802a775.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/poster/WhatsApp Video 2025-07-09 at 17.39.29_f802a775.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2025/WhatsApp Video 2025-07-09 at 14.19.13_da53ba2c.mp4" data-caption="July 9, 2025">
-                        <video preload="metadata" muted src="../images/summer-camp-2025/WhatsApp Video 2025-07-09 at 14.19.13_da53ba2c.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/poster/WhatsApp Video 2025-07-09 at 14.19.13_da53ba2c.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-09 at 14.19.01_bea1d5f2.jpg" data-caption="July 9, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-09 at 14.19.01_bea1d5f2.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-09 at 14.19.01_bea1d5f2.jpg" data-caption="July 9, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-09 at 14.19.01_bea1d5f2.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-09 at 14.19.01_2bcb128e.jpg" data-caption="July 9, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-09 at 14.19.01_2bcb128e.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-09 at 14.19.01_2bcb128e.jpg" data-caption="July 9, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-09 at 14.19.01_2bcb128e.jpg" alt="Summer Camp 2025">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-09 at 11.55.34_e88cdc24.jpg" data-caption="July 9, 2025">
-                        <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-09 at 11.55.34_e88cdc24.jpg" alt="Summer Camp 2025">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/web/WhatsApp Image 2025-07-09 at 11.55.34_e88cdc24.jpg" data-caption="July 9, 2025">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2025/thumb/WhatsApp Image 2025-07-09 at 11.55.34_e88cdc24.jpg" alt="Summer Camp 2025">
                     </figure>
                     <div class="gallery-item gallery-empty"></div>
                     <div class="gallery-item gallery-empty"></div>
@@ -217,331 +256,337 @@
                         </button>
                         </div>
                     </div>
-                    <div class="gallery-pane" id="gallery-2026">
-                        <div class="gallery-year-intro">
-                            <h2>Virtual to Reality</h2>
+                    <div class="gallery-pane active" id="gallery-2026" role="tabpanel" aria-labelledby="tab-2026">
+                        <div class="camp-year">
+                            <div class="camp-year-text">
+                                <span class="home-eyebrow">Summer Camp 2026</span>
+                                <h2>Virtual to Reality</h2>
                             <p class="gallery-year-theme"><span class="gallery-year-theme-label">Theme:</span> Armor of God</p>
                             <p class="gallery-year-description">A summer camp with virtual reality and interactive weekly themes quest experiences built around our custom STEM-based curriculum.</p>
-                        </div>
-                        <div class="gallery-feature-video">
-                            <video id="camp2026FeatureVideo" class="gallery-feature-video-media" preload="metadata" playsinline>
+                            </div>
+                            <div class="gallery-feature-video">
+                            <video id="camp2026FeatureVideo" class="gallery-feature-video-media" preload="none" poster="../images/summer-camp-2026/poster/CRFS 2026 Summer Camp Video.jpg" playsinline>
                                 <source src="../images/summer-camp-2026/CRFS%202026%20Summer%20Camp%20Video.mp4" type="video/mp4">
                             </video>
                             <button type="button" class="gallery-feature-play" id="camp2026FeaturePlay" aria-label="Play 2026 summer camp video">
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                             </button>
                         </div>
-                        <p class="gallery-media-label">Media:</p>
+                        </div>
+                        <div class="gallery-media-head">
+                            <h3>Photos &amp; videos</h3>
+                            <span class="gallery-page-info" aria-live="polite"></span>
+                        </div>
                         <div class="gallery-grid-wrap">
                         <button class="gallery-nav-btn prev" aria-label="Previous">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
                         </button>
                         <div class="gallery-grid">
                                                 <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-36.mp4" data-caption="August 31, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-36.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-31-13-22-36.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-34.mp4" data-caption="August 31, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-34.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-31-13-22-34.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-33 2.mp4" data-caption="August 31, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-33 2.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-31-13-22-33 2.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-33.mp4" data-caption="August 31, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-33.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-31-13-22-33.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-31.mp4" data-caption="August 31, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-31.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-31-13-22-31.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-30.mp4" data-caption="August 31, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-30.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-31-13-22-30.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-25.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-25.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-22-25.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-22-25.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-25 3.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-25 3.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-22-25 3.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-22-25 3.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-25 2.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-25 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-22-25 2.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-22-25 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-24.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-22-24.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-22-24.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-22-24.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-04-53.mp4" data-caption="August 31, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-04-53.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-31-13-04-53.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-52.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-52.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-04-52.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-04-52.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-51.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-51.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-04-51.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-04-51.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-51 2.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-51 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-04-51 2.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-04-51 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49 3.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49 3.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-04-49 3.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-04-49 3.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49 2.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-04-49 2.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-04-49 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49 4.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49 4.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-04-49 4.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-04-49 4.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49.jpg" data-caption="August 31, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-31-13-04-49.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-31-13-04-49.jpg" data-caption="August 31, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-31-13-04-49.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 7.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 7.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 7.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 7.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 6.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 6.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 6.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 6.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 5.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 5.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 5.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 5.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 8.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 8.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 8.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 8.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 9.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 9.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 9.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 9.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 3.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 3.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 3.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 3.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 2.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 2.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 4.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-39 4.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-39 4.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-39 4.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-38 3.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-38 3.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-38 3.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-38 3.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-38 2.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-38 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-38 2.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-38 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-38.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-38.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-38.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-38.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-36.jpg" data-caption="August 28, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-28-01-56-36.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-28-01-56-36.jpg" data-caption="August 28, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-28-01-56-36.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-27-16-46-06.jpg" data-caption="August 27, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-27-16-46-06.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-27-16-46-06.jpg" data-caption="August 27, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-27-16-46-06.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-27-16-46-04.jpg" data-caption="August 27, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-27-16-46-04.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-27-16-46-04.jpg" data-caption="August 27, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-27-16-46-04.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-26-16-32-26.mp4" data-caption="August 26, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-26-16-32-26.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-26-16-32-26.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-18-22-54.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-18-22-54.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-18-22-54.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-18-22-54.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-18-22-51.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-18-22-51.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-18-22-51.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-18-22-51.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-18-00.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-18-00.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-18-00.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-18-00.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-18-00 2.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-18-00 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-18-00 2.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-18-00 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-18-00 3.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-18-00 3.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-18-00 3.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-18-00 3.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-59.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-59.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-17-59.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-17-59.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-56.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-56.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-17-56.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-17-56.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-55.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-55.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-17-55.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-17-55.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-54.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-54.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-17-54.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-17-54.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-50.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-50.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-17-50.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-17-50.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-49.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-17-49.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-17-49.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-17-49.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-07-46.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-07-46.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-07-46.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-07-46.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-07-46 2.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-07-46 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-07-46 2.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-07-46 2.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-21-15-05-11.mp4" data-caption="August 21, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-21-15-05-11.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-21-15-05-11.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-05-11.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-05-11.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-05-11.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-05-11.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-04-29.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-04-29.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-04-29.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-04-29.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-21-15-03-09.mp4" data-caption="August 21, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-21-15-03-09.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-21-15-03-09.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-01-29.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-01-29.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-01-29.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-01-29.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-21-15-01-17.jpg" data-caption="August 21, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-21-15-01-17.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-21-15-01-17.jpg" data-caption="August 21, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-21-15-01-17.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-20-23-16-20.jpg" data-caption="August 20, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-20-23-16-20.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-20-23-16-20.jpg" data-caption="August 20, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-20-23-16-20.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-20-20-07-03.mp4" data-caption="August 20, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-20-20-07-03.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-20-20-07-03.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-20-20-07-02.mp4" data-caption="August 20, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-20-20-07-02.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-20-20-07-02.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-20-20-04-27.jpg" data-caption="August 20, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-20-20-04-27.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-20-20-04-27.jpg" data-caption="August 20, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-20-20-04-27.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-20-20-04-27 2.jpg" data-caption="August 20, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-20-20-04-27 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-20-20-04-27 2.jpg" data-caption="August 20, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-20-20-04-27 2.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-20-19-53-04.mp4" data-caption="August 20, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-20-19-53-04.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-20-19-53-04.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-20-19-53-04.jpg" data-caption="August 20, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-20-19-53-04.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-20-19-53-04.jpg" data-caption="August 20, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-20-19-53-04.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-20-19-50-43.jpg" data-caption="August 20, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-20-19-50-43.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-20-19-50-43.jpg" data-caption="August 20, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-20-19-50-43.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-20-17-43-31.jpg" data-caption="August 20, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-20-17-43-31.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-20-17-43-31.jpg" data-caption="August 20, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-20-17-43-31.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-20-17-42-22.mp4" data-caption="August 20, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-20-17-42-22.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-20-17-42-22.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-19-16-24-54.mp4" data-caption="August 19, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-19-16-24-54.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-19-16-24-54.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-19-16-17-13.mp4" data-caption="August 19, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-19-16-17-13.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-19-16-17-13.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-19-16-16-54.mp4" data-caption="August 19, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-19-16-16-54.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-19-16-16-54.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-19-16-14-55.jpg" data-caption="August 19, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-19-16-14-55.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-19-16-14-55.jpg" data-caption="August 19, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-19-16-14-55.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-19-16-14-53.jpg" data-caption="August 19, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-19-16-14-53.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-19-16-14-53.jpg" data-caption="August 19, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-19-16-14-53.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-19-16-06-37.mp4" data-caption="August 19, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-19-16-06-37.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-19-16-06-37.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-19-16-06-37 2.mp4" data-caption="August 19, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-19-16-06-37 2.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-08-19-16-06-37 2.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-17-16-24-26 2.jpg" data-caption="August 17, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-17-16-24-26 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-17-16-24-26 2.jpg" data-caption="August 17, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-17-16-24-26 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-17-16-24-26 3.jpg" data-caption="August 17, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-17-16-24-26 3.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-17-16-24-26 3.jpg" data-caption="August 17, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-17-16-24-26 3.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-17-16-24-26.jpg" data-caption="August 17, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-17-16-24-26.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-17-16-24-26.jpg" data-caption="August 17, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-17-16-24-26.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-17-15-58-10.jpg" data-caption="August 17, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-17-15-58-10.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-17-15-58-10.jpg" data-caption="August 17, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-17-15-58-10.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-17-15-58-09.jpg" data-caption="August 17, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-17-15-58-09.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-17-15-58-09.jpg" data-caption="August 17, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-17-15-58-09.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-17-44-04.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-17-44-04.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-17-44-04.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-17-44-04.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-17-44-04 2.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-17-44-04 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-17-44-04 2.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-17-44-04 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-17-42-24.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-17-42-24.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-17-42-24.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-17-42-24.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-17-37-36.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-17-37-36.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-17-37-36.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-17-37-36.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-15-56-55.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-15-56-55.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-15-56-55.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-15-56-55.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-12-20-33.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-12-20-33.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-12-20-33.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-12-20-33.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-12-20-32.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-12-20-32.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-12-20-32.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-12-20-32.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-12-16-35 2.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-12-16-35 2.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-12-16-35 2.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-12-16-35 2.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-12-16-35.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-12-16-35.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-12-16-35.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-12-16-35.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-12-10-59.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-12-10-59.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-12-10-59.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-12-10-59.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-14-12-10-57.jpg" data-caption="August 14, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-14-12-10-57.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-14-12-10-57.jpg" data-caption="August 14, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-14-12-10-57.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-12-16-45-09.jpg" data-caption="August 12, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-12-16-45-09.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-12-16-45-09.jpg" data-caption="August 12, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-12-16-45-09.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-12-16-11-43.jpg" data-caption="August 12, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-12-16-11-43.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-12-16-11-43.jpg" data-caption="August 12, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-12-16-11-43.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-11-13-42-17.jpg" data-caption="August 11, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-11-13-42-17.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-11-13-42-17.jpg" data-caption="August 11, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-11-13-42-17.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-08-11-13-08-12.jpg" data-caption="August 11, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-08-11-13-08-12.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-08-11-13-08-12.jpg" data-caption="August 11, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-08-11-13-08-12.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-07-08-17-06-12.mp4" data-caption="July 8, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-07-08-17-06-12.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-07-08-17-06-12.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-07-08-16-48-35.jpg" data-caption="July 8, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-07-08-16-48-35.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-07-08-16-48-35.jpg" data-caption="July 8, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-07-08-16-48-35.jpg" alt="Summer Camp 2026">
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-07-08-16-48-34.jpg" data-caption="July 8, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-07-08-16-48-34.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-07-08-16-48-34.jpg" data-caption="July 8, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-07-08-16-48-34.jpg" alt="Summer Camp 2026">
                     </figure>
                     <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-07-07-21-11-44.mp4" data-caption="July 7, 2026">
-                        <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-07-07-21-11-44.mp4"></video>
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/poster/VIDEO-2026-07-07-21-11-44.jpg" alt="Video preview">
                         <span class="gallery-play">▶</span>
                     </figure>
-                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/PHOTO-2026-07-07-21-11-41.jpg" data-caption="July 7, 2026">
-                        <img src="../images/summer-camp-2026/PHOTO-2026-07-07-21-11-41.jpg" alt="Summer Camp 2026">
+                    <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2026/web/PHOTO-2026-07-07-21-11-41.jpg" data-caption="July 7, 2026">
+                        <img loading="lazy" decoding="async" src="../images/summer-camp-2026/thumb/PHOTO-2026-07-07-21-11-41.jpg" alt="Summer Camp 2026">
                     </figure>
                     <div class="gallery-item gallery-empty"></div>
 </div>
@@ -550,23 +595,25 @@
                         </button>
                         </div>
                         </div>
-                    <div class="gallery-pane" id="gallery-2027">
-                        <div class="gallery-year-intro">
-                            <h2>Superstar Academy</h2>
+                    <div class="gallery-pane" id="gallery-2027" role="tabpanel" aria-labelledby="tab-2027">
+                        <div class="camp-year">
+                            <div class="camp-year-text">
+                                <span class="home-eyebrow">Summer Camp 2027 · Coming soon</span>
+                                <h2>Superstar Academy</h2>
                             <p class="gallery-year-theme"><span class="gallery-year-theme-label">Theme:</span> Child of God &amp; Giftings</p>
                             <p class="gallery-year-description">A camp where participants engage in art, dance, and acting as K-pop trainees.</p>
-                        </div>
-                        <div class="gallery-feature-video">
-                            <video id="camp2027FeatureVideo" class="gallery-feature-video-media" preload="metadata" playsinline>
+                                <p class="camp-year-note">Online registration begins in June, promotional flyers will be available with more details.</p>
+                                <a href="contact.html" class="home-btn">Contact Us</a>
+                            </div>
+                            <div class="gallery-feature-video">
+                            <video id="camp2027FeatureVideo" class="gallery-feature-video-media" preload="none" poster="../images/poster/Superstar Academy - Teaser Trailer %231.jpg" playsinline>
                                 <source src="../images/Superstar%20Academy%20-%20Teaser%20Trailer%20%231.mp4" type="video/mp4">
                             </video>
                             <button type="button" class="gallery-feature-play" id="camp2027FeaturePlay" aria-label="Play 2027 summer camp teaser video">
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                             </button>
                         </div>
-                    </div>
-                    <div class="gallery-nav">
-                        <span class="gallery-page-info" id="galleryPageInfo"></span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -607,13 +654,46 @@
         </div>
     </footer>
 
+    <script>
+        // swipe left or right on a photo grid to change pages
+        document.querySelectorAll('.gallery-grid-wrap').forEach(function (wrap) {
+            var startX = null;
+            var startY = null;
+            var swiped = false;
+
+            wrap.addEventListener('touchstart', function (e) {
+                swiped = false;
+                startX = e.touches.length === 1 ? e.touches[0].clientX : null;
+                startY = e.touches[0].clientY;
+            }, { passive: true });
+
+            wrap.addEventListener('touchend', function (e) {
+                if (startX === null) return;
+                var dx = e.changedTouches[0].clientX - startX;
+                var dy = e.changedTouches[0].clientY - startY;
+                startX = null;
+                // ignore taps and mostly vertical scrolling
+                if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+                swiped = true;
+                wrap.querySelector('.gallery-nav-btn.' + (dx < 0 ? 'next' : 'prev')).click();
+            });
+
+            // a swipe should not also open the photo under the finger
+            wrap.addEventListener('click', function (e) {
+                if (swiped && e.target.closest('.gallery-item')) {
+                    e.stopPropagation();
+                    swiped = false;
+                }
+            }, true);
+        });
+    </script>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <script>
         var pageSize = 8;
         var currentPage = 0;
-        var activeYear = '2025';
-        var galleryPageInfo = document.getElementById('galleryPageInfo');
+        var activeYear = '2026';
 
         function getGalleryNav(direction) {
             var pane = document.querySelector('#gallery-' + activeYear);
@@ -634,21 +714,16 @@
             if (currentPage < 0) currentPage = 0;
             items.forEach(function (item, i) {
                 item.style.display = (Math.floor(i / pageSize) === currentPage) ? '' : 'none';
+                // fetch the next page's previews ahead of time
+                var img = item.querySelector('img[loading]');
+                if (img && Math.floor(i / pageSize) === currentPage + 1) img.loading = 'eager';
             });
             var prevBtn = getGalleryNav('prev');
             var nextBtn = getGalleryNav('next');
-            var nav = document.querySelector('.gallery-nav');
-            if (items.length === 0) {
-                galleryPageInfo.textContent = '';
-                if (prevBtn) prevBtn.disabled = true;
-                if (nextBtn) nextBtn.disabled = true;
-                if (nav) nav.style.display = 'none';
-                return;
-            }
-            galleryPageInfo.textContent = 'Page ' + (currentPage + 1) + ' of ' + pages;
+            var info = document.querySelector('#gallery-' + activeYear + ' .gallery-page-info');
+            if (info) info.textContent = 'Page ' + (currentPage + 1) + ' of ' + pages;
             if (prevBtn) prevBtn.disabled = currentPage === 0;
             if (nextBtn) nextBtn.disabled = currentPage >= pages - 1;
-            if (nav) nav.style.display = '';
         }
 
         document.querySelectorAll('.gallery-tab').forEach(function (tab) {
@@ -656,8 +731,11 @@
                 document.querySelectorAll('.gallery-feature-video-media').forEach(function (video) {
                     if (!video.paused) video.pause();
                 });
-                document.querySelectorAll('.gallery-tab').forEach(function (t) { t.classList.remove('active'); });
-                tab.classList.add('active');
+                document.querySelectorAll('.gallery-tab').forEach(function (t) {
+                    t.classList.toggle('active', t === tab);
+                    t.setAttribute('aria-selected', t === tab);
+                    t.tabIndex = t === tab ? 0 : -1;
+                });
                 document.querySelectorAll('.gallery-pane').forEach(function (pane) { pane.classList.remove('active'); });
                 var target = document.getElementById('gallery-' + tab.dataset.year);
                 if (target) target.classList.add('active');
@@ -665,6 +743,16 @@
                 currentPage = 0;
                 updateGallery();
             });
+        });
+
+        document.querySelector('.gallery-tabs').addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+            var tabs = Array.from(this.querySelectorAll('.gallery-tab'));
+            var step = e.key === 'ArrowRight' ? 1 : -1;
+            var next = tabs[(tabs.indexOf(document.activeElement) + step + tabs.length) % tabs.length];
+            e.preventDefault();
+            next.focus();
+            next.click();
         });
 
         document.querySelectorAll('.gallery-nav-btn.prev').forEach(function (btn) {
