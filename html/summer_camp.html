@@ -7,7 +7,7 @@
     <title>Summer Camp - Christian Respite Family Service</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../css/style.css?v=45" rel="stylesheet">
+    <link href="../css/style.css?v=51" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
 </head>
 
@@ -27,8 +27,16 @@
                 <a href="about.html">About</a>
                 <a href="ministry.html">Ministry</a>
                 <a href="services.html">Services</a>
-                <a href="contact.html">Contact</a>
+                <div class="nav-dropdown">
+                    <button type="button" class="nav-dropdown-btn" aria-expanded="false">Community and Outreach <svg class="nav-dropdown-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+                    <div class="nav-dropdown-menu">
+                        <a href="community_events.html">Community Events</a>
+                        <a href="volunteering.html">Volunteering</a>
+                        <a href="partnerships.html">Partnerships</a>
+                    </div>
+                </div>
                 <a href="summer_camp.html" class="active">Summer Camp</a>
+                <a href="contact.html">Contact</a>
             </div>
             <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
                 <span></span>
@@ -42,8 +50,16 @@
             <a href="about.html">About</a>
             <a href="ministry.html">Ministry</a>
             <a href="services.html">Services</a>
-            <a href="contact.html">Contact</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-btn" aria-expanded="false">Community and Outreach <svg class="nav-dropdown-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+                <div class="nav-dropdown-menu">
+                    <a href="community_events.html">Community Events</a>
+                    <a href="volunteering.html">Volunteering</a>
+                    <a href="partnerships.html">Partnerships</a>
+                </div>
+            </div>
             <a href="summer_camp.html" class="active">Summer Camp</a>
+            <a href="contact.html">Contact</a>
             <div class="mobile-menu-social">
                 <a href="https://www.youtube.com/@crfsweb8775" class="social-btn youtube" target="_blank" aria-label="YouTube">
                     <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
@@ -88,14 +104,17 @@
                 <div class="gallery-tabs">
                     <button class="gallery-tab active" data-year="2025">2025</button>
                     <button class="gallery-tab" data-year="2026">2026</button>
+                    <button class="gallery-tab" data-year="2027">2027</button>
                 </div>
 
                 <div class="gallery-stage">
                     <div class="gallery-viewport">
-                        <button class="gallery-nav-btn prev" id="galleryPrev" aria-label="Previous">
+                        <div class="gallery-pane active" id="gallery-2025">
+                        <p class="gallery-media-label">Media:</p>
+                        <div class="gallery-grid-wrap">
+                        <button class="gallery-nav-btn prev" aria-label="Previous">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
                         </button>
-                        <div class="gallery-pane active" id="gallery-2025">
                         <div class="gallery-grid">
                     <figure class="gallery-item" data-type="image" data-src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.06_e69e04d6.jpg" data-caption="July 20, 2025">
                         <img src="../images/summer-camp-2025/WhatsApp Image 2025-07-20 at 18.43.06_e69e04d6.jpg" alt="Summer Camp 2025">
@@ -193,8 +212,30 @@
                     <div class="gallery-item gallery-empty"></div>
                     <div class="gallery-item gallery-empty"></div>
                     </div>
+                        <button class="gallery-nav-btn next" aria-label="Next">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+                        </div>
                     </div>
                     <div class="gallery-pane" id="gallery-2026">
+                        <div class="gallery-year-intro">
+                            <h2>Virtual to Reality</h2>
+                            <p class="gallery-year-theme"><span class="gallery-year-theme-label">Theme:</span> Armor of God</p>
+                            <p class="gallery-year-description">A summer camp with virtual reality and interactive weekly themes quest experiences built around our custom STEM-based curriculum.</p>
+                        </div>
+                        <div class="gallery-feature-video">
+                            <video id="camp2026FeatureVideo" class="gallery-feature-video-media" preload="metadata" playsinline>
+                                <source src="../images/summer-camp-2026/CRFS%202026%20Summer%20Camp%20Video.mp4" type="video/mp4">
+                            </video>
+                            <button type="button" class="gallery-feature-play" id="camp2026FeaturePlay" aria-label="Play 2026 summer camp video">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                            </button>
+                        </div>
+                        <p class="gallery-media-label">Media:</p>
+                        <div class="gallery-grid-wrap">
+                        <button class="gallery-nav-btn prev" aria-label="Previous">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
                         <div class="gallery-grid">
                                                 <figure class="gallery-item" data-type="video" data-src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-36.mp4" data-caption="August 31, 2026">
                         <video preload="metadata" muted src="../images/summer-camp-2026/VIDEO-2026-08-31-13-22-36.mp4"></video>
@@ -504,10 +545,25 @@
                     </figure>
                     <div class="gallery-item gallery-empty"></div>
 </div>
-                        </div>
-                        <button class="gallery-nav-btn next" id="galleryNext" aria-label="Next">
+                        <button class="gallery-nav-btn next" aria-label="Next">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
                         </button>
+                        </div>
+                        </div>
+                    <div class="gallery-pane" id="gallery-2027">
+                        <div class="gallery-year-intro">
+                            <h2>Superstar Academy</h2>
+                            <p class="gallery-year-theme"><span class="gallery-year-theme-label">Theme:</span> Child of God &amp; Giftings</p>
+                            <p class="gallery-year-description">A camp where participants engage in art, dance, and acting as K-pop trainees.</p>
+                        </div>
+                        <div class="gallery-feature-video">
+                            <video id="camp2027FeatureVideo" class="gallery-feature-video-media" preload="metadata" playsinline>
+                                <source src="../images/Superstar%20Academy%20-%20Teaser%20Trailer%20%231.mp4" type="video/mp4">
+                            </video>
+                            <button type="button" class="gallery-feature-play" id="camp2027FeaturePlay" aria-label="Play 2027 summer camp teaser video">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                            </button>
+                        </div>
                     </div>
                     <div class="gallery-nav">
                         <span class="gallery-page-info" id="galleryPageInfo"></span>
@@ -558,8 +614,11 @@
         var currentPage = 0;
         var activeYear = '2025';
         var galleryPageInfo = document.getElementById('galleryPageInfo');
-        var galleryPrev = document.getElementById('galleryPrev');
-        var galleryNext = document.getElementById('galleryNext');
+
+        function getGalleryNav(direction) {
+            var pane = document.querySelector('#gallery-' + activeYear);
+            return pane ? pane.querySelector('.gallery-nav-btn.' + direction) : null;
+        }
 
         function updateGallery(direction) {
             var grid = document.querySelector('#gallery-' + activeYear + ' .gallery-grid');
@@ -576,13 +635,27 @@
             items.forEach(function (item, i) {
                 item.style.display = (Math.floor(i / pageSize) === currentPage) ? '' : 'none';
             });
+            var prevBtn = getGalleryNav('prev');
+            var nextBtn = getGalleryNav('next');
+            var nav = document.querySelector('.gallery-nav');
+            if (items.length === 0) {
+                galleryPageInfo.textContent = '';
+                if (prevBtn) prevBtn.disabled = true;
+                if (nextBtn) nextBtn.disabled = true;
+                if (nav) nav.style.display = 'none';
+                return;
+            }
             galleryPageInfo.textContent = 'Page ' + (currentPage + 1) + ' of ' + pages;
-            galleryPrev.disabled = currentPage === 0;
-            galleryNext.disabled = currentPage >= pages - 1;
+            if (prevBtn) prevBtn.disabled = currentPage === 0;
+            if (nextBtn) nextBtn.disabled = currentPage >= pages - 1;
+            if (nav) nav.style.display = '';
         }
 
         document.querySelectorAll('.gallery-tab').forEach(function (tab) {
             tab.addEventListener('click', function () {
+                document.querySelectorAll('.gallery-feature-video-media').forEach(function (video) {
+                    if (!video.paused) video.pause();
+                });
                 document.querySelectorAll('.gallery-tab').forEach(function (t) { t.classList.remove('active'); });
                 tab.classList.add('active');
                 document.querySelectorAll('.gallery-pane').forEach(function (pane) { pane.classList.remove('active'); });
@@ -594,13 +667,17 @@
             });
         });
 
-        galleryPrev.addEventListener('click', function () {
-            if (currentPage > 0) { currentPage--; updateGallery('prev'); }
+        document.querySelectorAll('.gallery-nav-btn.prev').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                if (currentPage > 0) { currentPage--; updateGallery('prev'); }
+            });
         });
 
-        galleryNext.addEventListener('click', function () {
-            var pages = Math.max(1, Math.ceil(document.querySelectorAll('#gallery-' + activeYear + ' .gallery-item').length / pageSize));
-            if (currentPage < pages - 1) { currentPage++; updateGallery('next'); }
+        document.querySelectorAll('.gallery-nav-btn.next').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var pages = Math.max(1, Math.ceil(document.querySelectorAll('#gallery-' + activeYear + ' .gallery-item').length / pageSize));
+                if (currentPage < pages - 1) { currentPage++; updateGallery('next'); }
+            });
         });
 
         updateGallery();
@@ -633,6 +710,47 @@
             bootstrap.Modal.getInstance(galleryModal).hide();
         });
 
+        function setupFeatureVideo(videoId, playId) {
+            var video = document.getElementById(videoId);
+            var playBtn = document.getElementById(playId);
+            if (!video || !playBtn) return;
+            var wrap = video.closest('.gallery-feature-video');
+            function startFeatureVideo() {
+                if (wrap) wrap.classList.add('is-playing');
+                video.controls = true;
+                var playPromise = video.play();
+                if (playPromise && playPromise.catch) {
+                    playPromise.catch(function () {
+                        if (wrap) wrap.classList.remove('is-playing');
+                        video.controls = false;
+                    });
+                }
+            }
+
+            playBtn.addEventListener('click', startFeatureVideo);
+            video.addEventListener('click', function () {
+                if (video.paused) startFeatureVideo();
+            });
+            video.addEventListener('play', function () {
+                if (wrap) wrap.classList.add('is-playing');
+                video.controls = true;
+            });
+            video.addEventListener('pause', function () {
+                if (video.ended) return;
+                if (wrap) wrap.classList.add('is-playing');
+                video.controls = true;
+            });
+            video.addEventListener('ended', function () {
+                playBtn.style.display = '';
+                if (wrap) wrap.classList.remove('is-playing');
+                video.controls = false;
+                video.load();
+            });
+        }
+
+        setupFeatureVideo('camp2026FeatureVideo', 'camp2026FeaturePlay');
+        setupFeatureVideo('camp2027FeatureVideo', 'camp2027FeaturePlay');
+
         galleryModal.addEventListener('click', function (e) {
             if (!modalBody.contains(e.target)) return;
             var media = modalBody.firstElementChild;
@@ -662,6 +780,33 @@
             });
         }
     </script>
+
+    <script>
+        document.querySelectorAll('.nav-dropdown-btn').forEach(function (button) {
+            button.addEventListener('click', function (e) {
+                e.stopPropagation();
+                var dropdown = button.closest('.nav-dropdown');
+                var open = !dropdown.classList.contains('open');
+                document.querySelectorAll('.nav-dropdown').forEach(function (item) {
+                    item.classList.remove('open');
+                    item.querySelector('.nav-dropdown-btn').setAttribute('aria-expanded', 'false');
+                });
+                dropdown.classList.toggle('open', open);
+                button.setAttribute('aria-expanded', open);
+            });
+        });
+
+        document.addEventListener('click', function (e) {
+            if (!e.target.closest('.nav-dropdown')) {
+                document.querySelectorAll('.nav-dropdown').forEach(function (item) {
+                    item.classList.remove('open');
+                    item.querySelector('.nav-dropdown-btn').setAttribute('aria-expanded', 'false');
+                });
+            }
+        });
+    </script>
+
+    <script src="../js/accessibility.js"></script>
 
 </body>
 </html>
