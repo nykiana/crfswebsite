@@ -2295,7 +2295,8 @@ body.menu-open {
     }
 }
 
-@media (max-width: 768px) {
+/* the menu button replaces the full menu below 992px */
+@media (max-width: 991.98px) {
     body {
         padding-top: 70px;
     }
@@ -2321,6 +2322,9 @@ body.menu-open {
         top: 70px;
         height: calc(100vh - 70px);
     }
+}
+
+@media (max-width: 768px) {
     .carousel-item {
         height: 20rem;
     }
@@ -4454,4 +4458,27 @@ textarea {
 /* leave vertical scrolling to the browser; sideways swipes change gallery pages */
 .camp-page .gallery-grid-wrap {
     touch-action: pan-y pinch-zoom;
+}
+
+/* link to the separate camp website: in the header and under Registration */
+.camp-panel .container {
+    text-align: center;
+}
+.camp-panel .camp-site-btn {
+    margin-top: 20px;
+    font-family: 'Lora', serif;
+    font-size-adjust: none;
+}
+.camp-register .camp-site-btn {
+    margin-top: 12px;
+}
+
+/* if a tablet is turned sideways while the menu is open, close it */
+@media (min-width: 992px) {
+    .mobile-menu {
+        display: none;
+    }
+    body.menu-open {
+        overflow: auto;
+    }
 }
